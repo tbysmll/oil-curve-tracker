@@ -16,45 +16,45 @@ and commits the day's curves, charts and the table below.
 
 <!-- LATEST-NUMBERS:START -->
 
-Run at 02 Dec 2026 17:41 UK time. Prices in $/bbl. Every row shows the date its prices come from.
+Run at 03 Dec 2026 21:41 UK time. Prices in $/bbl. Every row shows the date its prices come from.
 
 ### Today's numbers
 
 | Measure | Value | Reading | Data date | Working |
 |---|---:|---|---|---|
-| Brent M1-M2 | +0.83 | backwardation | 01 Dec 2026 | 2027-01 minus 2027-02 |
-| Brent M1-M6 | +9.15 | backwardation | 01 Dec 2026 | 2027-01 minus 2027-06 |
-| Brent M1-M12 | +16.20 | backwardation | 01 Dec 2026 | 2027-01 minus 2027-12 |
-| WTI M1-M2 | +1.18 | backwardation | 01 Dec 2026 | 2027-01 minus 2027-02 |
-| WTI M1-M6 | +6.18 | backwardation | 01 Dec 2026 | 2027-01 minus 2027-06 |
-| WTI M1-M12 | +12.36 | backwardation | 01 Dec 2026 | 2027-01 minus 2027-12 |
-| Brent-WTI spot spread (EIA) | +9.56 | location spread | 24 Nov 2026 | Brent 91.80 minus WTI 82.24 |
-| Dated Brent minus front-month future | +0.40 | spot above future | 24 Nov 2026 (latest date both sources have) | EIA 91.80 minus Yahoo BZ=F 91.40 |
-| Dated Brent minus front-month future, 2-year average | +2.91 | today +0.40 vs 2-year average +2.91 | 25 Nov 2024 to 24 Nov 2026 | mean of 495 trading days with both EIA and Yahoo prices |
-| WTI M1-M2 percentile vs EIA history | 94.7% | higher than 94.7% of trading days, 2010-24 | today 01 Dec 2026; history 04 Jan 2010 to 05 Apr 2024 | +1.18 is higher than 3,407 of 3,598 trading days |
+| Brent M1-M2 | +2.67 | backwardation | 02 Dec 2026 | 2027-02 minus 2027-03 |
+| Brent M1-M6 | +9.90 | backwardation | 02 Dec 2026 | 2027-02 minus 2027-07 |
+| Brent M1-M12 | +16.52 | backwardation | 02 Dec 2026 | 2027-02 minus 2028-01 |
+| WTI M1-M2 | +1.18 | backwardation | 02 Dec 2026 | 2027-01 minus 2027-02 |
+| WTI M1-M6 | +6.35 | backwardation | 02 Dec 2026 | 2027-01 minus 2027-06 |
+| WTI M1-M12 | +12.79 | backwardation | 02 Dec 2026 | 2027-01 minus 2027-12 |
+| Brent-WTI spot spread (EIA) | +11.56 | location spread | 01 Dec 2026 | Brent 98.28 minus WTI 86.72 |
+| Dated Brent minus front-month future | +3.49 | spot above future | 01 Dec 2026 (latest date both sources have) | EIA 98.28 minus Yahoo BZ=F 94.79 |
+| Dated Brent minus front-month future, 2-year average | +2.93 | today +3.49 vs 2-year average +2.93 | 02 Dec 2024 to 01 Dec 2026 | mean of 495 trading days with both EIA and Yahoo prices |
+| WTI M1-M2 percentile vs EIA history | 94.7% | higher than 94.7% of trading days, 2010-24 | today 02 Dec 2026; history 04 Jan 2010 to 05 Apr 2024 | +1.18 is higher than 3,407 of 3,598 trading days |
 
 ### Charts
 
-**Figure 1: Both curves in backwardation; Brent steeper at +16.20 $/bbl over 12 months**  
+**Figure 1: Both curves in backwardation; Brent steeper at +16.52 $/bbl over 12 months**  
 Futures price by delivery month, $/bbl: latest (solid) vs the same contracts one month earlier (dashed)
 
 ![Figure 1](docs/charts/curves.svg)
 
-*Source: NYMEX via Yahoo Finance. Data as of 01 Dec 2026 (Brent), 01 Dec 2026 (WTI).*
+*Source: NYMEX via Yahoo Finance. Data as of 02 Dec 2026 (Brent), 02 Dec 2026 (WTI).*
 
-**Figure 2: Brent-WTI spot spread down 9.02 $/bbl over the past month, to +9.56**  
+**Figure 2: Brent-WTI spot spread down 1.03 $/bbl over the past month, to +11.56**  
 Daily Brent (Dated, FOB) minus WTI (Cushing) spot price, $/bbl
 
 ![Figure 2](docs/charts/brent_wti_spread.svg)
 
-*Source: EIA. Data as of 24 Nov 2026.*
+*Source: EIA. Data as of 01 Dec 2026.*
 
-**Figure 3: Six-month spreads both down on the month: Brent +9.15, WTI +6.18 $/bbl**  
-Daily spread between today's M1 and M6 contracts, held fixed (Brent Jan-27 minus Jun-27; WTI Jan-27 minus Jun-27), $/bbl
+**Figure 3: Six-month spreads both down on the month: Brent +9.90, WTI +6.35 $/bbl**  
+Daily spread between today's M1 and M6 contracts, held fixed (Brent Feb-27 minus Jul-27; WTI Jan-27 minus Jun-27), $/bbl
 
 ![Figure 3](docs/charts/m1_m6_fixed.svg)
 
-*Source: NYMEX via Yahoo Finance. Data as of 01 Dec 2026 (Brent), 01 Dec 2026 (WTI).*
+*Source: NYMEX via Yahoo Finance. Data as of 02 Dec 2026 (Brent), 02 Dec 2026 (WTI).*
 
 **Figure 4: WTI M1-M2 at +1.18 $/bbl: higher than 94.7% of trading days, 2010-24**  
 Number of days at each WTI M1-M2 spread, Jan-10 to Apr-24 (3,598 days); gold line = latest value
@@ -62,15 +62,15 @@ Number of days at each WTI M1-M2 spread, Jan-10 to Apr-24 (3,598 days); gold lin
 ![Figure 4](docs/charts/wti_m1m2_history.svg)
 
 *Note: 18 days below -4.00 $/bbl not shown (lowest -58.06 on 20 Apr 2020).*  
-*Source: EIA (history to 05 Apr 2024), NYMEX via Yahoo Finance (latest, 01 Dec 2026).*
+*Source: EIA (history to 05 Apr 2024), NYMEX via Yahoo Finance (latest, 02 Dec 2026).*
 
-**Figure 5: Brent-WTI front-month spread up over the year, to +8.38 $/bbl from +3.85**  
+**Figure 5: Brent-WTI front-month spread up over the year, to +8.34 $/bbl from +3.81**  
 Continuous front-month futures, $/bbl (top); Brent minus WTI, $/bbl (bottom)
 
 ![Figure 5](docs/charts/front_month_comparison.svg)
 
 *Note: Continuous front-month series switch to the next contract on roll days, so a sudden jump on those days isn't a real price move.*  
-*Source: NYMEX via Yahoo Finance (BZ=F, CL=F). Data as of 01 Dec 2026.*
+*Source: NYMEX via Yahoo Finance (BZ=F, CL=F). Data as of 02 Dec 2026.*
 
 ### Notes
 
