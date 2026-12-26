@@ -1,6 +1,6 @@
 # Oil Curve Tracker summary
 
-Run at 25 Dec 2026 02:41 UK time. Prices in $/bbl. Every row shows the date its prices come from.
+Run at 26 Dec 2026 02:30 UK time. Prices in $/bbl. Every row shows the date its prices come from.
 
 ### Today's numbers
 
@@ -48,7 +48,7 @@ Number of days at each WTI M1-M2 spread, Jan-10 to Apr-24 (3,598 days); gold lin
 *Note: 18 days below -4.00 $/bbl not shown (lowest -58.06 on 20 Apr 2020).*  
 *Source: EIA (history to 05 Apr 2024), NYMEX via Yahoo Finance (latest, 24 Dec 2026).*
 
-**Figure 5: Brent-WTI front-month spread up over the year, to +7.29 $/bbl from +3.89**  
+**Figure 5: Brent-WTI front-month spread up over the year, to +9.87 $/bbl from +3.89**  
 Continuous front-month futures, $/bbl (top); Brent minus WTI, $/bbl (bottom)
 
 ![Figure 5](../docs/charts/front_month_comparison.svg)
